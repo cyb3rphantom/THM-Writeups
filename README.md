@@ -13,36 +13,3 @@
 | [![UA High School](https://shieldcn.dev/badge/UA_High_School-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/ua-high-school.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/yueiua) | [![Video](https://shieldcn.dev/badge/Video-0163FF.svg?variant=outline)](https://youtu.be/uDKztVbnGhM) |
 
 </details>
-
-<details open>
-<summary><strong>AOC-2026</strong> (3 rooms)</summary>
-
-| Writeup | Room |
-|---|---|
-| [![Day 0 - CEO Message](https://shieldcn.dev/badge/Day_0_--_CEO_Message-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/day0.html) |  |
-| [![Day 1 - Who's Home?](https://shieldcn.dev/badge/Day_1_--_Who's_Home%3F-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/day01.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) |
-| [![Day 2 -](https://shieldcn.dev/badge/Day_2_---0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/day02.html) |  |
-
-</details>
-
-<details open>
-<summary><strong>The Byte Lotus</strong> (14 rooms)</summary>
-
-| Writeup | Room |
-|---|---|
-| [![Day 1 - The Concierge Knows Too Much](https://shieldcn.dev/badge/Day_1_--_The_Concierge_Knows_Too_Much-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day1.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-theconciergeknows-2d7eb4d9) |
-| [![Day 2 - 404 Room](https://shieldcn.dev/badge/Day_2_--_404_Room-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day2.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-room404-804573bf) |
-| [![Day 3 - Complimentary](https://shieldcn.dev/badge/Day_3_--_Complimentary-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day3.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-complimentary-05e0b604) |
-| [![Day 4 - Packed Light](https://shieldcn.dev/badge/Day_4_--_Packed_Light-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day4.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-packedlight-02e5330c) |
-| [![Day 5 - Beach Bar](https://shieldcn.dev/badge/Day_5_--_Beach_Bar-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day5.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-beachbar-d849f7f7) |
-| [![Day 6 - Overheard at Breakfast](https://shieldcn.dev/badge/Day_6_--_Overheard_at_Breakfast-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day6.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-overheardatbreakfast-6f01793c) |
-| [![Day 7 - Do Not Disturb](https://shieldcn.dev/badge/Day_7_--_Do_Not_Disturb-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day7.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-donotdisturb-84a45644) |
-| [![Day 8 - Towel on the Sunbed](https://shieldcn.dev/badge/Day_8_--_Towel_on_the_Sunbed-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day8.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-towelonthesunbed-61271709) |
-| [![Day 9 - CryptoCabana](https://shieldcn.dev/badge/Day_9_--_CryptoCabana-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day9.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-cryptocabana-f81cac95) |
-| [![Day 10 - The Hollow Shell](https://shieldcn.dev/badge/Day_10_--_The_Hollow_Shell-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day10.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-thehollowshell-ddb582ac) |
-| [![Day 11 - Infinity Pool](https://shieldcn.dev/badge/Day_11_--_Infinity_Pool-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day11.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-infinitypool-5b3548af) |
-| [![Day 12 - After Hours](https://shieldcn.dev/badge/Day_12_--_After_Hours-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day12.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-afterhours-b090d1f0) |
-| [![Day 13 - The Guestbook](https://shieldcn.dev/badge/Day_13_--_The_Guestbook-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day13.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-theguestbook-0130ffaf) |
-| [![Day 14 - Management Wants a Word](https://shieldcn.dev/badge/Day_14_--_Management_Wants_a_Word-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/thebytelotus/day14.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41) |
-
-</details>
