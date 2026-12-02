@@ -1,5 +1,5 @@
 <details open>
-<summary><strong>AOC-2026</strong> (3 rooms)</summary>
+<summary><strong>Advent of Cyber 2026</strong> (3 rooms)</summary>
 
 | Writeup | Room |
 |---|---|
