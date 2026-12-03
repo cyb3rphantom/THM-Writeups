@@ -1,3 +1,6 @@
+# TryHackMe Advent of Cyber 2026 Writeups
+
+
 <details open>
 <summary><strong>AOC-2026</strong> (4 rooms)</summary>
 
