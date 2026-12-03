@@ -1,3 +1,6 @@
+# TryHackMe The Byte Lotus 2026 Writeups
+
+
 <details open>
 <summary><strong>The Byte Lotus</strong> (14 rooms)</summary>
 
