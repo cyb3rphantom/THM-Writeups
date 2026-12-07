@@ -2,7 +2,7 @@
 
 
 <details open>
-<summary><strong>AOC-2026</strong> (7 rooms)</summary>
+<summary><strong>AOC-2026</strong> (9 rooms)</summary>
 
 | Writeup | Room |
 |---|---|
@@ -12,6 +12,8 @@
 | [![Day 3 - Gone Phishing](https://shieldcn.dev/badge/Day_3_--_Gone_Phishing-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/gone-phishing.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/phishing-aoc2026-o2380uhfet) |
 | [![Day 4 - /home Alone](https://shieldcn.dev/badge/Day_4_--_%2Fhome_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/home-alone.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg) |
 | [![Day 5 - Open House](https://shieldcn.dev/badge/Day_5_--_Open_House-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/open-house.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) |
+| [![Day 6 - hLLM Alone](https://shieldcn.dev/badge/Day_6_--_hLLM_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/hllm-alone.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/llmfundamentals-aoc2026-2plxn2049t) |
+| [![Day 7 - Home Page Alone](https://shieldcn.dev/badge/Day_7_--_Home_Page_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/home-page-alone.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/webbasics-aoc2026-hap1rzb4an) |
 
 
 </details>
