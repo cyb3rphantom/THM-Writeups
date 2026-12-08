@@ -14,6 +14,7 @@
 | [![Day 5 - Open House](https://shieldcn.dev/badge/Day_5_--_Open_House-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/open-house.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) |
 | [![Day 6 - hLLM Alone](https://shieldcn.dev/badge/Day_6_--_hLLM_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/hllm-alone.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/llmfundamentals-aoc2026-2plxn2049t) |
 | [![Day 7 - Home Page Alone](https://shieldcn.dev/badge/Day_7_--_Home_Page_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/home-page-alone.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/webbasics-aoc2026-hap1rzb4an) |
+| [![Day 8 - Behind Every Door](https://shieldcn.dev/badge/Day_8_--_Behind_Every_Door-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/behind-every-door.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/directorybruteforcing-aoc2026-x8fj2k4rqp) |
 
 
 </details>
