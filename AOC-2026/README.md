@@ -15,6 +15,7 @@
 | [![Day 6 - hLLM Alone](https://shieldcn.dev/badge/Day_6_--_hLLM_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/hllm-alone.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/llmfundamentals-aoc2026-2plxn2049t) |
 | [![Day 7 - Home Page Alone](https://shieldcn.dev/badge/Day_7_--_Home_Page_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/home-page-alone.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/webbasics-aoc2026-hap1rzb4an) |
 | [![Day 8 - Behind Every Door](https://shieldcn.dev/badge/Day_8_--_Behind_Every_Door-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/behind-every-door.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/directorybruteforcing-aoc2026-x8fj2k4rqp) |
-
-
+| [![Day 9 - Next Door Neighbour](https://shieldcn.dev/badge/Day_9_--_Next_Door_Neighbour-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/next-door-neighbour.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/idor-aoc2026-n8fbmwsa5v) |
+| [![Day 10 - Let Myself In](https://shieldcn.dev/badge/Day_10_--_Let_Myself_In-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/let-myself-in.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/sqli-aoc2026-doaxahxvpp) |
+| [![Day 11 - Say the Magic Words](https://shieldcn.dev/badge/Day_11_--_Say_the_Magic_Words-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/say-the-magic-words.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/promptinjection-aoc2026-t66h53dwa0) |
 </details>
