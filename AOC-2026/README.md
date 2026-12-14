@@ -18,4 +18,8 @@
 | [![Day 9 - Next Door Neighbour](https://shieldcn.dev/badge/Day_9_--_Next_Door_Neighbour-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/next-door-neighbour.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/idor-aoc2026-n8fbmwsa5v) |
 | [![Day 10 - Let Myself In](https://shieldcn.dev/badge/Day_10_--_Let_Myself_In-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/let-myself-in.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/sqli-aoc2026-doaxahxvpp) |
 | [![Day 11 - Say the Magic Words](https://shieldcn.dev/badge/Day_11_--_Say_the_Magic_Words-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/say-the-magic-words.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/promptinjection-aoc2026-t66h53dwa0) |
+| [![Day 12 - Last Cookie Standing](https://shieldcn.dev/badge/Day_12_--_Last_Cookie_Standing-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/last-cookie-standing.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/raceconditions-aoc2026-k7m4qz9x2p) |
+| [![Day 13 - Neighbourhood Watch](https://shieldcn.dev/badge/Day_13_--_Neighbourhood_Watch-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/neighbourhood-watch.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/socfundamentals-aoc2026-ta70kvk9k1) |
+| [![Day 14 - Home Page Alone](https://shieldcn.dev/badge/Day_14_--_Home_Page_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/the-pickpocket.html) |  |
 </details>
+
