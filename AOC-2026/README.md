@@ -2,7 +2,7 @@
 
 
 <details open>
-<summary><strong>AOC-2026</strong> (9 rooms)</summary>
+<summary><strong>AOC-2026</strong> (17 rooms)</summary>
 
 | Writeup | Room |
 |---|---|
