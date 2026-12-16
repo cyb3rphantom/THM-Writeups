@@ -1,5 +1,5 @@
 <details open>
-<summary><strong>AOC-2026</strong> (9 rooms)</summary>
+<summary><strong>AOC-2026</strong> (17 rooms)</summary>
 
 | Writeup | Room |
 |---|---|
@@ -17,9 +17,11 @@
 | [![Day 11 - Say the Magic Words](https://shieldcn.dev/badge/Day_11_--_Say_the_Magic_Words-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/say-the-magic-words.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/promptinjection-aoc2026-t66h53dwa0) |
 | [![Day 12 - Last Cookie Standing](https://shieldcn.dev/badge/Day_12_--_Last_Cookie_Standing-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/last-cookie-standing.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/raceconditions-aoc2026-k7m4qz9x2p) |
 | [![Day 13 - Neighbourhood Watch](https://shieldcn.dev/badge/Day_13_--_Neighbourhood_Watch-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/neighbourhood-watch.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/socfundamentals-aoc2026-ta70kvk9k1) |
-| [![Day 14 - Home Page Alone](https://shieldcn.dev/badge/Day_14_--_Home_Page_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/the-pickpocket.html) |  |
-</details>
+| [![Day 14 - The Pickpocket](https://shieldcn.dev/badge/Day_14_--_The_Pickpocket-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/the-pickpocket.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/malwareawareness-aoc2026-593d0b1e31) | 
+| [![Day 15 - Who Turned Out the Lights](https://shieldcn.dev/badge/Day_15_--_Who_Turned_Out_the_Lights-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/who-turned-out-the-lights.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/networktrafficanalysis-aoc2026-f9nsphgbrg) |
+| [![Day 16 - Footprints In the Snow](https://shieldcn.dev/badge/Day_16_--_Footprints_In_the_Snow-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/footprints-in-the-snow.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/loganalysis-aoc2026-84rlodr7fx) |
 
+</details>
 
 
 <details open>
