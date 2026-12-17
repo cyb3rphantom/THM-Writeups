@@ -23,6 +23,6 @@
 | [![Day 14 - The Pickpocket](https://shieldcn.dev/badge/Day_14_--_The_Pickpocket-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/the-pickpocket.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/malwareawareness-aoc2026-593d0b1e31) | 
 | [![Day 15 - Who Turned Out the Lights](https://shieldcn.dev/badge/Day_15_--_Who_Turned_Out_the_Lights-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/who-turned-out-the-lights.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/networktrafficanalysis-aoc2026-f9nsphgbrg) |
 | [![Day 16 - Footprints In the Snow](https://shieldcn.dev/badge/Day_16_--_Footprints_In_the_Snow-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/footprints-in-the-snow.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/loganalysis-aoc2026-84rlodr7fx) |
-
+| [![Day 17 - Unwrap the Evidence](https://shieldcn.dev/badge/Day_17_--_Unwrap_the_Evidence-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/unwrap-the-evidence.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/digitalforensics-aoc2026-0hl4xr6ed8) |
 </details>
 
