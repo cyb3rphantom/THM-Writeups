@@ -1,5 +1,5 @@
 <details open>
-<summary><strong>AOC-2026</strong> (17 rooms)</summary>
+<summary><strong>AOC-2026</strong> (19 rooms)</summary>
 
 | Writeup | Room |
 |---|---|
@@ -21,6 +21,7 @@
 | [![Day 15 - Who Turned Out the Lights](https://shieldcn.dev/badge/Day_15_--_Who_Turned_Out_the_Lights-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/who-turned-out-the-lights.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/networktrafficanalysis-aoc2026-f9nsphgbrg) |
 | [![Day 16 - Footprints In the Snow](https://shieldcn.dev/badge/Day_16_--_Footprints_In_the_Snow-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/footprints-in-the-snow.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/loganalysis-aoc2026-84rlodr7fx) |
 | [![Day 17 - Unwrap the Evidence](https://shieldcn.dev/badge/Day_17_--_Unwrap_the_Evidence-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/unwrap-the-evidence.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/digitalforensics-aoc2026-0hl4xr6ed8) |
+| [![Day 18 - Homemade](https://shieldcn.dev/badge/Day_18_--_Homemade-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/homemade.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/livingofftheland-aoc2026-c6bd7rx4o6) |
 </details>
 
 
