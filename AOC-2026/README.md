@@ -2,7 +2,7 @@
 
 
 <details open>
-<summary><strong>AOC-2026</strong> (24 rooms)</summary>
+<summary><strong>AOC-2026</strong> (25 rooms)</summary>
 
 | Writeup | Room |
 |---|---|
@@ -30,5 +30,6 @@
 | [![Day 21 - Top of the Stairs](https://shieldcn.dev/badge/Day_21_--_Top_of_the_Stairs-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/top-of-the-stairs.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/privilegeescalation-aoc2026-2owxuuuvpt) |
 | [![Day 22 - Booby Trapped Invite](https://shieldcn.dev/badge/Day_22_--_Booby_Trapped_Invite-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/booby-trapped-invite.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/indirectpromptinjection-aoc2026-rcp8m3ps4g) |
 | [![Day 23 - IAM Home Alone](https://shieldcn.dev/badge/Day_23_--_IAM_Home_Alone-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/iam-home-alone.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/awssecurity-aoc2026-qajqc5u42z) |
+| [![Day 24 - Merry Christmas, Ya Filthy Animal](https://shieldcn.dev/badge/Day_24_--_Merry_Christmas%2C_Ya_Filthy_Animal-0163FF.svg?variant=default)](https://cyb3rphantom.com/thm/aoc-2026/merry-christmas-ya-filthy-animal.html) | [![Room](https://shieldcn.dev/badge/Room-D501FB.svg?variant=default)](https://tryhackme.com/room/finalstand-aoc2026-3bt1fjyqaz) |
 </details>
 
